@@ -5,7 +5,7 @@ from ..core.config import settings
 
 
 database_url = URL.create(
-    drivername="mysql+mysqlconnector",
+    drivername="mysql+pymysql",
     username=settings.database_user,
     password=settings.database_password,
     host=settings.database_host,
